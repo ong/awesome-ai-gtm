@@ -57,6 +57,7 @@ AI systems that work alongside reps — providing real-time call guidance, autom
 
 Tools for Generative Engine Optimization — monitoring and improving how brands appear in AI-generated answers across ChatGPT, Perplexity, Gemini, and other AI search engines.
 
+- [CitedPulse](https://citedpulse.com) - Tracks brand visibility, share of voice, and cited source URLs across ChatGPT Search, Perplexity, and Google Gemini on unbranded buyer-intent prompts, with a free side-by-side Google + AI rank checker, technical AI crawler audit, and `llms.txt` generator.
 - [Sitefire](https://sitefire.ai) - Analyzes how AI models (ChatGPT, Gemini, etc.) source and cite web content, then generates optimized pages and identifies third-party sites to increase brand visibility in AI-generated answers.
 - [Profound](https://www.tryprofound.com) - Tracks brand visibility across AI answer engines (ChatGPT, Perplexity, Google AI Overviews), monitors real user prompts, analyzes citations, and generates content briefs to improve how a brand appears in AI search results.
 - [Frase](https://www.frase.io) - Researches top-ranking pages for a given topic, provides a content editor with real-time SEO scoring, and includes a GEO score for optimizing content to be cited by AI platforms like ChatGPT and Perplexity.
@@ -128,7 +129,6 @@ AI that writes marketing copy, sales content, and campaign materials for go-to-m
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) - Research agent that takes a natural-language query, generates sub-questions, retrieves information from 20+ web sources concurrently, and compiles results into a cited report exportable as PDF, Word, or Markdown.
 - [AI Lead Generator (Bright Data)](https://github.com/brightdata/ai-lead-generator) - Streamlit-based Python application that accepts a target persona description, scrapes contact data from sources like LinkedIn via Bright Data's API, then scores and ranks leads against an ideal customer profile using OpenAI.
 - [AI Company Researcher](https://github.com/mayooear/ai-company-researcher) - LangGraph-based tool that takes a company website URL, crawls and extracts structured data using FireCrawl, and synthesizes findings into a research report via an LLM. Supports human-in-the-loop review with revision cycles.
-
 ---
 
 ## Contributing
