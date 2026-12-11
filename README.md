@@ -52,6 +52,7 @@ AI systems that work alongside reps — providing real-time call guidance, autom
 - [Momentum](https://www.momentum.io) - Automation layer connecting sales call recorders (like Gong), Salesforce, and Slack. Automatically updates CRM fields, sends deal alerts to Slack, generates call summaries, and creates Slack-based deal rooms synced with Salesforce.
 - [Lavender](https://www.lavender.ai) - Email assistant that scores draft sales emails on a 0–100 scale based on length, reading level, tone, and personalization, then suggests improvements. Surfaces prospect and company data within the email composer.
 - [Aurasell](https://www.aurasell.com) - GTM operating system that adds workflow automation on top of Salesforce, HubSpot, and other CRMs. Automates research, enrichment, qualification, outreach, and CRM updates across the sales cycle, with access to an 84M+ account and 950M+ contact database.
+- [Lead Scorer](https://lead-scorer.com/mcp-server) - Connects Claude Code and Codex to a B2B acquisition workspace. Teams can turn posts and comments into prospect research or content ideas, schedule approved LinkedIn posts, and track qualified opportunities through closing.
 
 ## AI Visibility & GEO
 
