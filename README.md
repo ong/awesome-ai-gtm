@@ -128,6 +128,7 @@ AI that writes marketing copy, sales content, and campaign materials for go-to-m
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) - Research agent that takes a natural-language query, generates sub-questions, retrieves information from 20+ web sources concurrently, and compiles results into a cited report exportable as PDF, Word, or Markdown.
 - [AI Lead Generator (Bright Data)](https://github.com/brightdata/ai-lead-generator) - Streamlit-based Python application that accepts a target persona description, scrapes contact data from sources like LinkedIn via Bright Data's API, then scores and ranks leads against an ideal customer profile using OpenAI.
 - [AI Company Researcher](https://github.com/mayooear/ai-company-researcher) - LangGraph-based tool that takes a company website URL, crawls and extracts structured data using FireCrawl, and synthesizes findings into a research report via an LLM. Supports human-in-the-loop review with revision cycles.
+- [Leadsets GTM skills](https://github.com/leadsets/leadsets-skills) - MIT-licensed skills for AI agents that build prospect lists, enrich and verify contacts, and research accounts through the Leadsets remote MCP server, a B2B contact data API for agents.
 
 ---
 
