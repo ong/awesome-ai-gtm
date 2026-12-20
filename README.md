@@ -128,6 +128,7 @@ AI that writes marketing copy, sales content, and campaign materials for go-to-m
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) - Research agent that takes a natural-language query, generates sub-questions, retrieves information from 20+ web sources concurrently, and compiles results into a cited report exportable as PDF, Word, or Markdown.
 - [AI Lead Generator (Bright Data)](https://github.com/brightdata/ai-lead-generator) - Streamlit-based Python application that accepts a target persona description, scrapes contact data from sources like LinkedIn via Bright Data's API, then scores and ranks leads against an ideal customer profile using OpenAI.
 - [AI Company Researcher](https://github.com/mayooear/ai-company-researcher) - LangGraph-based tool that takes a company website URL, crawls and extracts structured data using FireCrawl, and synthesizes findings into a research report via an LLM. Supports human-in-the-loop review with revision cycles.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 
 ---
 
