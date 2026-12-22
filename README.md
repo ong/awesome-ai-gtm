@@ -91,6 +91,7 @@ AI tools that find, score, enrich, and prioritize leads using firmographic, tech
 - [UserGems](https://www.usergems.com) - Tracks job changes of former customers and champions, surfaces those contacts as warm leads at their new companies, and scores accounts based on buying signals and ICP fit.
 - [Common Room](https://www.commonroom.io) - Customer intelligence platform that captures buying signals from 50+ digital sources (community forums, social media, product usage, GitHub, etc.), resolves anonymous activity to identified contacts, and scores them for follow-up.
 - [Warmly](https://www.warmly.ai) - Identifies anonymous website visitors at the person and company level using third-party data, then automates outreach via AI chat, email, and LinkedIn based on intent signals.
+- [Wildcard](https://trywildcard.ai) - Identifies the humans and the buyers behind AI agents visiting a B2B website, detects AI agents linked to the person who sent them, and shows which pages they view.
 - [Unify](https://www.unifygtm.com) - Go-to-market platform combining intent signal monitoring from 10+ sources with automated outbound workflows, allowing teams to build sequences that research, qualify, and message prospects in one tool.
 - [MadKudu](https://www.madkudu.com) - Lead scoring platform that uses machine learning to combine product usage data, behavioral signals, and firmographic information to rank leads by conversion likelihood. Now part of HG Insights.
 
